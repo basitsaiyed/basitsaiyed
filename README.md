@@ -1,75 +1,76 @@
-<h1 align="center">Hi 👋, I'm Basit Saiyed</h1>
-<h3 align="center">MERN developer</h3>
-<img src="https://media.tenor.com/VN3nLPQa8qwAAAAC/coding.gif" alt="Coding GIF from Tenor">
+# Hi 👋, I'm Basit Saiyed
 
-- 🔭 I’m currently working on **Project Management App**
+### Software Engineer | MSc Artificial Intelligence @ University of Birmingham
 
-- 🌱 I’m currently learning **NEXTJs, PostgreSQL, Prisma**
+I build scalable backend systems, explore intelligent technologies, and enjoy solving real-world engineering problems.
 
-- 💬 Ask me about **MERN**
+Currently pursuing my **MSc in Artificial Intelligence at the University of Birmingham**, with professional experience in backend development, microservices, databases, and cloud infrastructure.
 
-- 📫 How to reach me **basitsaiyed19123@gmail.com**
+- 🎓 Pursuing MSc Artificial Intelligence at the University of Birmingham
+- 💻 Experienced in backend development with **Go, PostgreSQL and distributed systems**
+- ☁️ Working with cloud platforms including **AWS and Azure**
+- 🧠 Exploring Artificial Intelligence, Machine Learning and Computer Vision
+- 🔭 Building projects around AI, developer productivity and intelligent applications
+- 🌱 Currently deepening my knowledge of AI engineering and system design
+- 📫 Reach me at [**basitsaiyed19123@gmail.com**](mailto\:basitsaiyed19123@gmail.com)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-  </a> &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> 
-  </a> 
-</p>
+### 🛠️ Languages and Technologies
 
-<!-- Adding space between the images -->
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=basitsaiyed&show_icons=true&locale=en&layout=compact" alt="basitsaiyed" style="margin-right: 20px;" /></p>
+**Programming Languages**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=basitsaiyed&show_icons=true&locale=en" alt="basitsaiyed" /></p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=go,python,js,ts,cpp,bash](https://skillicons.dev/icons?i=go,python,js,ts,cpp,bash)" /> \</p>
+
+**Backend & Databases**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,redis,graphql](https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,redis,graphql)" />
+\</p>
+
+**Frontend Development**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind)" /> \</p>
+
+**Cloud, DevOps & Tools**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,git,github,linux,nginx,figma](https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,git,github,linux,nginx,figma)" /> \</p>
+
+**AI & Data Science**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv)" />
+\</p>
+
+---
+
+### 🚀 Featured Interests
+
+- **Backend Engineering:** Microservices, API design, distributed systems and database architecture.
+- **Cloud Engineering:** Deployments, infrastructure and scalable application development.
+- **Artificial Intelligence:** Machine learning, neural networks and computer vision.
+- **Open Source:** Building useful tools and contributing to developer-focused projects.
+
+---
+
+### 📊 GitHub Statistics
+
+\<p>
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=basitsaiyed&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=basitsaiyed\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=basitsaiyed&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=basitsaiyed\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+### 🤝 Let's Connect
+
+\<p>
+&#x20; \<a href="mailto\:basitsaiyed19123\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/basitsaiyed](https://github.com/basitsaiyed)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+*Always learning. Always building. Always curious.* 🚀
