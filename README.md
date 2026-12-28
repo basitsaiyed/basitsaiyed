@@ -15,9 +15,7 @@ Building scalable backend systems and exploring intelligent technologies.
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=basitsaiyed&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=basitsaiyed&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=basitsaiyed&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
